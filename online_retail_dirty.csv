@@ -1,0 +1,41 @@
+transaction_id,customer_country,product_category,quantity,unit_price,total_sales,payment_method
+1,UK,Electronics,5,45.50,227.50,Credit Card
+2,UK,Electronics,3,45.50,136.50,Credit Card
+3,Netherlands,Clothing,2,25.75,51.50,Debit Card
+4,Netherlands,clothing,1,25.75,25.75,Debit Card
+5,Germany,Home,8,12.99,103.92,Credit Card
+6,Germany,Home,4,12.99,51.96,PayPal
+7,France,Electronics,2,89.99,179.98,Credit Card
+8,France,Electronics,10,89.99,899.90,Credit Card
+9,Spain,Clothing,3,35.00,105.00,PayPal
+10,Spain,clothing,6,35.00,210.00,Debit Card
+11,UK,Home,5,18.50,,Credit Card
+12,UK,Home,3,,55.50,Credit Card
+13,Netherlands,Electronics,2,55.00,110.00,
+14,Netherlands,Electronics,2,55.00,110.00,Credit Card
+15,Germany,Clothing,4,42.00,168.00,PayPal
+16,Germany,Clothing,7,42.00,294.00,Debit Card
+17,France,Home,3,29.99,89.97,Credit Card
+18,France,Home,2,29.99,59.98,Credit Card
+19,Spain,Electronics,1,199.99,199.99,PayPal
+20,Spain,Electronics,999999,199.99,199999900.01,Credit Card
+21,UK,Clothing,2,33.25,66.50,Debit Card
+22,UK,Clothing,2,33.25,66.50,Debit Card
+23,Netherlands,Home,6,15.75,94.50,Credit Card
+24,Netherlands,Home,4,15.75,63.00,Credit Card
+25,Germany,Electronics,1,72.50,72.50,PayPal
+26,Germany,electonics,3,72.50,217.50,PayPal
+27,France,Clothing,5,28.00,140.00,Credit Card
+28,France,Clothing,8,28.00,224.00,Debit Card
+29,Spain,Home,2,45.99,91.98,Credit Card
+30,Spain,Home,2,45.99,91.98,Credit Card
+31,UK,Electronics,,120.00,240.00,Credit Card
+32,UK,Electronics,2,120.00,,Credit Card
+33,Netherlands,Clothing,3,50.00,150.00,PayPal
+34,Netherlands,CLOTHING,4,50.00,200.00,Credit Card
+35,Germany,Home,1,99.50,99.50,Debit Card
+36,Germany,Home,5,99.50,497.50,Debit Card
+37,France,Electronics,6,65.00,390.00,Credit Card
+38,France,Electronics,4,65.00,260.00,PayPal
+39,Spain,Clothing,2,48.75,97.50,Debit Card
+40,Spain,Clothing,3,48.75,146.25,Credit Card
